@@ -1,0 +1,321 @@
+TY  - JOUR
+ID  - hu2010_r1
+AU  - Hu, Nan
+AU  - Clifford, Robert J
+AU  - Yang, Howard H
+AU  - Wang, Chaoyu
+AU  - Goldstein, Alisa M
+AU  - Ding, Ti
+AU  - Taylor, Philip R
+AU  - Lee, Maxwell P
+TI  - Genome wide analysis of DNA copy number neutral loss of heterozygosity (CNNLOH) and its relation to gene expression in esophageal squamous cell carcinoma.
+JO  - BMC genomics
+JA  - BMC Genomics
+PY  - 2010
+VL  - 11
+SP  - 576
+DO  - 10.1186/1471-2164-11-576
+PM  - 20955586
+UR  - https://doi.org/10.1186/1471-2164-11-576
+ER  - 
+
+TY  - JOUR
+ID  - hu2015_r2
+AU  - Hu, Nan
+AU  - Wang, Chaoyu
+AU  - Clifford, Robert J
+AU  - Yang, Howard H
+AU  - Su, Hua
+AU  - Wang, Lemin
+AU  - Wang, Yuan
+AU  - Xu, Yi
+AU  - Tang, Ze-Zhong
+AU  - Ding, Ti
+AU  - Zhang, Tongwu
+AU  - Goldstein, Alisa M
+AU  - Giffen, Carol
+AU  - Lee, Maxwell P
+AU  - Taylor, Philip R
+TI  - Integrative genomics analysis of genes with biallelic loss and its relation to the expression of mRNA and micro-RNA in esophageal squamous cell carcinoma.
+JO  - BMC genomics
+JA  - BMC Genomics
+PY  - 2015
+VL  - 16
+IS  - 1
+SP  - 732
+DO  - 10.1186/s12864-015-1919-0
+PM  - 26409826
+UR  - https://doi.org/10.1186/s12864-015-1919-0
+ER  - 
+
+TY  - JOUR
+ID  - su2011_r3
+AU  - Su, Hua
+AU  - Hu, Nan
+AU  - Yang, Howard H
+AU  - Wang, Chaoyu
+AU  - Takikita, Mikiko
+AU  - Wang, Quan-Hong
+AU  - Giffen, Carol
+AU  - Clifford, Robert
+AU  - Hewitt, Stephen M
+AU  - Shou, Jian-Zhong
+AU  - Goldstein, Alisa M
+AU  - Lee, Maxwell P
+AU  - Taylor, Philip R
+TI  - Global gene expression profiling and validation in esophageal squamous cell carcinoma and its association with clinical phenotypes.
+JO  - Clinical cancer research : an official journal of the American Association for Cancer Research
+JA  - Clin Cancer Res
+PY  - 2011
+VL  - 17
+IS  - 9
+SP  - 2955-66
+DO  - 10.1158/1078-0432.ccr-10-2724
+PM  - 21385931
+UR  - https://doi.org/10.1158/1078-0432.ccr-10-2724
+ER  - 
+
+TY  - JOUR
+ID  - nicolauneto2018_r4
+AU  - Nicolau-Neto, Pedro
+AU  - Da Costa, Nathalia Meireles
+AU  - de Souza Santos, Paulo Thiago
+AU  - Gonzaga, Isabela Martins
+AU  - Ferreira, Maria Aparecida
+AU  - Guaraldi, Simone
+AU  - Moreira, Miguel Angelo
+AU  - Seuánez, Hector N
+AU  - Brewer, Lilian
+AU  - Bergmann, Anke
+AU  - Boroni, Mariana
+AU  - Mencalha, Andre Luiz
+AU  - Kruel, Cleber Dario Pinto
+AU  - Lima, Sheila Coelho Soares
+AU  - Esposito, Dominic
+AU  - Simão, Tatiana Almeida
+AU  - Pinto, Luis Felipe Ribeiro
+TI  - Esophageal squamous cell carcinoma transcriptome reveals the effect of FOXM1 on patient outcome through novel PIK3R3 mediated activation of PI3K signaling pathway.
+JO  - Oncotarget
+JA  - Oncotarget
+PY  - 2018
+VL  - 9
+IS  - 24
+SP  - 16634-16647
+DO  - 10.18632/oncotarget.24621
+PM  - 29682174
+UR  - https://doi.org/10.18632/oncotarget.24621
+ER  - 
+
+TY  - JOUR
+ID  - shi2022_r5
+AU  - Shi, Ke
+AU  - Li, Yueqi
+AU  - Yang, Liang
+AU  - Zhang, Zichao
+AU  - Guo, Dan
+AU  - Zhang, Jinzhong
+AU  - Lu, Yucheng
+TI  - Profiling transcriptional heterogeneity of epithelium, fibroblasts, and immune cells in esophageal squamous cell carcinoma by single-cell RNA sequencing.
+JO  - FASEB journal : official publication of the Federation of American Societies for Experimental Biology
+JA  - FASEB J
+PY  - 2022
+VL  - 36
+IS  - 11
+SP  - e22620
+DO  - 10.1096/fj.202200898r
+PM  - 36260317
+UR  - https://doi.org/10.1096/fj.202200898r
+ER  - 
+
+TY  - JOUR
+ID  - jia2023_r6
+AU  - Jia, Yongxu
+AU  - Zhang, Baifeng
+AU  - Zhang, Chunyang
+AU  - Kwong, Dora Lai-Wan
+AU  - Chang, Zhiwei
+AU  - Li, Shanshan
+AU  - Wang, Zehua
+AU  - Han, Huiqiong
+AU  - Li, Jing
+AU  - Zhong, Yali
+AU  - Sui, Xin
+AU  - Fu, Li
+AU  - Guan, Xinyuan
+AU  - Qin, Yanru
+TI  - Single-Cell Transcriptomic Analysis of Primary and Metastatic Tumor Ecosystems in Esophageal Squamous Cell Carcinoma.
+JO  - Advanced science (Weinheim, Baden-Wurttemberg, Germany)
+JA  - Adv Sci (Weinh)
+PY  - 2023
+VL  - 10
+IS  - 7
+SP  - e2204565
+DO  - 10.1002/advs.202204565
+PM  - 36709495
+UR  - https://doi.org/10.1002/advs.202204565
+ER  - 
+
+TY  - JOUR
+ID  - edgar2002_r7
+AU  - Edgar, R.
+TI  - Gene Expression Omnibus: NCBI gene expression and hybridization array data repository
+JO  - Nucleic Acids Research
+JA  - Nucleic Acids Research
+PY  - 2002
+VL  - 30
+IS  - 1
+SP  - 207-210
+DO  - 10.1093/nar/30.1.207
+UR  - https://doi.org/10.1093/nar/30.1.207
+ER  - 
+
+TY  - JOUR
+ID  - ritchie2015_r8
+AU  - Ritchie, Matthew E.
+AU  - Phipson, Belinda
+AU  - Wu, Di
+AU  - Hu, Yifang
+AU  - Law, Charity W.
+AU  - Shi, Wei
+AU  - Smyth, Gordon K.
+TI  - limma powers differential expression analyses for RNA-sequencing and microarray studies
+JO  - Nucleic Acids Research
+JA  - Nucleic Acids Research
+PY  - 2015
+VL  - 43
+IS  - 7
+SP  - e47-e47
+DO  - 10.1093/nar/gkv007
+UR  - https://doi.org/10.1093/nar/gkv007
+ER  - 
+
+TY  - JOUR
+ID  - johnson2007_r9
+AU  - Johnson, W. Evan
+AU  - Li, Cheng
+AU  - Rabinovic, Ariel
+TI  - Adjusting batch effects in microarray expression data using empirical Bayes methods
+JO  - Biostatistics
+JA  - Biostatistics
+PY  - 2007
+VL  - 8
+IS  - 1
+SP  - 118-127
+DO  - 10.1093/biostatistics/kxj037
+UR  - https://doi.org/10.1093/biostatistics/kxj037
+ER  - 
+
+TY  - JOUR
+ID  - leek2012_r10
+AU  - Leek, Jeffrey T.
+AU  - Johnson, W. Evan
+AU  - Parker, Hilary S.
+AU  - Jaffe, Andrew E.
+AU  - Storey, John D.
+TI  - The sva package for removing batch effects and other unwanted variation in high-throughput experiments
+JO  - Bioinformatics
+JA  - Bioinformatics
+PY  - 2012
+VL  - 28
+IS  - 6
+SP  - 882-883
+DO  - 10.1093/bioinformatics/bts034
+UR  - https://doi.org/10.1093/bioinformatics/bts034
+ER  - 
+
+TY  - JOUR
+ID  - langfelder2008_r11
+AU  - Langfelder, Peter
+AU  - Horvath, Steve
+TI  - WGCNA: an R package for weighted correlation network analysis
+JO  - BMC Bioinformatics
+JA  - BMC Bioinformatics
+PY  - 2008
+VL  - 9
+IS  - 1
+SP  - 559
+DO  - 10.1186/1471-2105-9-559
+UR  - https://doi.org/10.1186/1471-2105-9-559
+ER  - 
+
+TY  - JOUR
+ID  - szklarczyk2023_r12
+AU  - Szklarczyk, Damian
+AU  - Kirsch, Rebecca
+AU  - Koutrouli, Mikaela
+AU  - Nastou, Katerina
+AU  - Mehryary, Farrokh
+AU  - Hachilif, Radja
+AU  - Gable, Annika L
+AU  - Fang, Tao
+AU  - Doncheva, Nadezhda T
+AU  - Pyysalo, Sampo
+AU  - Bork, Peer
+AU  - Jensen, Lars J
+AU  - von Mering, Christian
+TI  - The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest
+JO  - Nucleic Acids Research
+JA  - Nucleic Acids Research
+PY  - 2023
+VL  - 51
+IS  - D1
+SP  - D638-D646
+DO  - 10.1093/nar/gkac1000
+UR  - https://doi.org/10.1093/nar/gkac1000
+ER  - 
+
+TY  - JOUR
+ID  - wolf2018_r13
+AU  - Wolf, F. Alexander
+AU  - Angerer, Philipp
+AU  - Theis, Fabian J.
+TI  - SCANPY: large-scale single-cell gene expression data analysis
+JO  - Genome Biology
+JA  - Genome Biology
+PY  - 2018
+VL  - 19
+IS  - 1
+SP  - 15
+DO  - 10.1186/s13059-017-1382-0
+UR  - https://doi.org/10.1186/s13059-017-1382-0
+ER  - 
+
+TY  - JOUR
+ID  - pedregosa2011_r14
+AU  - Pedregosa, Fabian
+AU  - Varoquaux, Gael
+AU  - Gramfort, Alexandre
+AU  - Michel, Vincent
+AU  - Thirion, Bertrand
+AU  - Grisel, Olivier
+AU  - Blondel, Mathieu
+AU  - Prettenhofer, Peter
+AU  - Weiss, Ron
+AU  - Dubourg, Vincent
+AU  - Vanderplas, Jake
+AU  - Passos, Alexandre
+AU  - Cournapeau, David
+AU  - Brucher, Matthieu
+AU  - Perrot, Matthieu
+AU  - Duchesnay, Edouard
+TI  - Scikit-learn: Machine Learning in Python
+JO  - Journal of Machine Learning Research
+JA  - J Mach Learn Res
+PY  - 2011
+VL  - 12
+SP  - 2825-2830
+UR  - https://jmlr.org/papers/v12/pedregosa11a.html
+ER  - 
+
+TY  - JOUR
+ID  - chen2016_r15
+AU  - Chen, Tianqi
+AU  - Guestrin, Carlos
+TI  - XGBoost
+JO  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+JA  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+PY  - 2016
+SP  - 785-794
+DO  - 10.1145/2939672.2939785
+UR  - https://doi.org/10.1145/2939672.2939785
+ER  - 

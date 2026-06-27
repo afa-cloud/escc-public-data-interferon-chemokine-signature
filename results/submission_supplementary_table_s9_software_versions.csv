@@ -1,0 +1,17 @@
+software,version,role
+Python,3.9.6,"Data handling, machine learning, scRNA analysis, manuscript assembly"
+R,4.6.0,"Differential expression, batch adjustment, WGCNA"
+pandas,2.3.3,Tabular data handling
+numpy,2.0.2,Numerical computation
+scipy,1.13.1,Statistical and numerical support
+scikit-learn,1.5.2,Machine-learning classifiers and ROC support
+scanpy,1.10.3,Single-cell RNA-seq processing
+xgboost,2.1.4,Machine-learning classifier
+matplotlib,3.9.4,Plotting support
+limma,3.68.4,Differential expression analysis
+sva,3.60.0,ComBat batch adjustment
+WGCNA,1.74,Weighted gene co-expression network analysis
+dynamicTreeCut,1.63.1,WGCNA module detection support
+impute,1.86.0,WGCNA dependency
+preprocessCore,1.74.0,WGCNA dependency
+Inkscape,"Inkscape 1.4.4 (dcaf3e7, 2026-05-05)",Manuscript figure export

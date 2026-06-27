@@ -1,0 +1,17 @@
+dataset,matrix_id,data_type,platform,sample_count,normal_or_control_samples,tumor_samples,analysis_role,role_boundary
+GSE20347,GSE20347,bulk expression,GPL571,34,,,discovery_candidate_same_platform,clean paired tumor/normal on GPL571; can be combined after batch check
+GSE38129,GSE38129,bulk expression,GPL571,60,,,discovery_candidate_same_platform,clean paired tumor/normal on GPL571; can be combined after batch check
+GSE75241,GSE75241,bulk expression,GPL5175,30,,,external_validation_candidate,tumor/normal expression matrix on independent platform
+GSE26886,GSE26886,bulk expression,GPL570,69,,,subset_validation_candidate,usable after extracting ESCC and normal squamous epithelium only
+GSE23400,GSE23400-GPL96,bulk expression,GPL96,106,,,external_validation_candidate,tumor/normal expression matrix on independent platform
+GSE23400,GSE23400-GPL97,bulk expression,GPL97,102,,,external_validation_candidate,tumor/normal expression matrix on independent platform
+GSE45670,GSE45670,bulk expression,GPL570,38,,,treatment_context_candidate,tumor/normal matrix includes CRT response labels; use after primary discovery
+GSE53625,GSE53625,bulk expression,GPL18109,358,,,clinical_calibration_candidate,large paired clinical/prognostic lncRNA platform; gene mapping must be verified
+GSE53624,GSE53624,bulk expression,GPL18109,238,,,clinical_calibration_candidate,large paired clinical/prognostic lncRNA platform; gene mapping must be verified
+GSE53622,GSE53622,bulk expression,GPL18109,120,,,clinical_calibration_candidate,large paired clinical/prognostic lncRNA platform; gene mapping must be verified
+GSE23400,GSE23400-GPL96,bulk expression validation matrix,GPL96,106,53,53,external_validation_matrix,local_gpl_annot
+GSE23400,GSE23400-GPL97,bulk expression validation matrix,GPL97,102,51,51,external_validation_matrix,local_gpl_annot
+GSE75241,GSE75241,bulk expression validation matrix,GPL5175,30,15,15,external_validation_matrix,soft_streamed_gene_assignment
+GSE160269,broad cell-type matrices,single-cell summarized matrix,GEO public matrix files,,,,broad cell-type source localization,"Used as source-localization support, not as cell-cell communication evidence."
+GSE196756,raw 10x matrices,single-cell RNA-seq,10x Genomics,6 samples,,,paired ESCC single-cell source localization,Used for source localization after QC and marker-based annotation.
+GSE203067,merged raw 10x matrix,single-cell RNA-seq,10x Genomics,"91,788 cells before QC",,,myeloid-subcluster source localization,"Used for myeloid-context support, not as full discovery evidence."

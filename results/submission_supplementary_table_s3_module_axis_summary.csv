@@ -1,0 +1,20 @@
+record_type,identifier,label,gene_count,tumor_correlation,fdr_or_score,candidate_gene_count,role,boundary
+WGCNA module,M05,M05,364,-0.888256987737333,9.99980423128445e-32,,normal_high,Disease-associated coexpression module.
+WGCNA module,M02,M02,923,0.814467473960916,1.17051329737161e-22,,tumor_high,Disease-associated coexpression module.
+WGCNA module,M01,M01,1629,-0.752900849411813,9.12858030230078e-18,,normal_high,Disease-associated coexpression module.
+WGCNA module,M11,M11,69,0.549736292082388,3.10341974995966e-08,,tumor_high,Disease-associated coexpression module.
+WGCNA module,M10,M10,77,-0.395494008938643,0.0002072469015407,,normal_high,Disease-associated coexpression module.
+WGCNA module,M13,M13,36,0.35950270648145,0.0008077411589795,,tumor_high,Disease-associated coexpression module.
+WGCNA module,M12,M12,39,0.342076196071787,0.0013729210005331,,tumor_high,Disease-associated coexpression module.
+WGCNA module,M04,M04,491,0.329410631248832,0.0019287054517609,,tumor_high,Disease-associated coexpression module.
+WGCNA module,M03,M03,594,-0.305528581635006,0.0039703535323179,,normal_high,Disease-associated coexpression module.
+WGCNA module,M07,M07,209,0.258962651289618,0.0152434541108761,,tumor_high,Disease-associated coexpression module.
+WGCNA module,M06,M06,231,-0.244201762136088,0.0209101945200694,,normal_high,Disease-associated coexpression module.
+WGCNA module,M09,M09,89,-0.133751663732618,0.205525736757299,,normal_high,Disease-associated coexpression module.
+WGCNA module,M08,M08,119,0.131767152209835,0.205525736757299,,tumor_high,Disease-associated coexpression module.
+candidate axis,candidate-axis,immune/inflammatory-chemokine candidate axis,2350,,0.5948,87,候选主轴优先复核,优先看是否由明确免疫模块和肿瘤相关模块共同支撑；后续需单细胞区分髓系、T/B 细胞和肿瘤上皮反应。
+candidate axis,A5,metabolism/lipid-transport observation axis,2375,,0.3748,206,候选主轴并行复核,若与特定 tumor-associated module 和外部验证稳定耦合，可作为非增殖/非基质的候选方向；仍需排除正常组织代谢差异。
+candidate axis,A2,ECM/TGF-beta background axis,1196,,0.3,64,高引力背景/校正轴,ESCC bulk 中极强但混杂风险高；只作为背景、分层或校正轴，除非后续出现非泛基质的独立证据。
+candidate axis,A4,squamous differentiation background axis,375,,0.3,47,组织组成/分化背景轴,很可能反映正常鳞状上皮比例或分化状态下降；后续必须用上皮内分层而不是 bulk 直接解释。
+candidate axis,A3,proliferation/cell-cycle background axis,1432,,0.1122,222,泛癌背景/校正轴,可用于肿瘤上皮增殖状态和模型性能基线，但不能直接作为 ESCC 特异机制。
+candidate axis,A6,hypoxia/p53-KRAS observation axis,2386,,0.0,0,候选主轴并行复核,优先作为候选轴，不提前命名为具体机制；若被单一角蛋白或泛应激牵引，应降级。

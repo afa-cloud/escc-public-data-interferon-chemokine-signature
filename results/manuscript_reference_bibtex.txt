@@ -1,0 +1,180 @@
+@article{hu2010_r1,
+  title = {Genome wide analysis of DNA copy number neutral loss of heterozygosity (CNNLOH) and its relation to gene expression in esophageal squamous cell carcinoma.},
+  author = {Hu, Nan and Clifford, Robert J and Yang, Howard H and Wang, Chaoyu and Goldstein, Alisa M and Ding, Ti and Taylor, Philip R and Lee, Maxwell P},
+  journal = {BMC genomics},
+  year = {2010},
+  volume = {11},
+  pages = {576},
+  doi = {10.1186/1471-2164-11-576},
+  pmid = {20955586},
+  url = {https://doi.org/10.1186/1471-2164-11-576}
+}
+
+@article{hu2015_r2,
+  title = {Integrative genomics analysis of genes with biallelic loss and its relation to the expression of mRNA and micro-RNA in esophageal squamous cell carcinoma.},
+  author = {Hu, Nan and Wang, Chaoyu and Clifford, Robert J and Yang, Howard H and Su, Hua and Wang, Lemin and Wang, Yuan and Xu, Yi and Tang, Ze-Zhong and Ding, Ti and Zhang, Tongwu and Goldstein, Alisa M and Giffen, Carol and Lee, Maxwell P and Taylor, Philip R},
+  journal = {BMC genomics},
+  year = {2015},
+  volume = {16},
+  number = {1},
+  pages = {732},
+  doi = {10.1186/s12864-015-1919-0},
+  pmid = {26409826},
+  url = {https://doi.org/10.1186/s12864-015-1919-0}
+}
+
+@article{su2011_r3,
+  title = {Global gene expression profiling and validation in esophageal squamous cell carcinoma and its association with clinical phenotypes.},
+  author = {Su, Hua and Hu, Nan and Yang, Howard H and Wang, Chaoyu and Takikita, Mikiko and Wang, Quan-Hong and Giffen, Carol and Clifford, Robert and Hewitt, Stephen M and Shou, Jian-Zhong and Goldstein, Alisa M and Lee, Maxwell P and Taylor, Philip R},
+  journal = {Clinical cancer research : an official journal of the American Association for Cancer Research},
+  year = {2011},
+  volume = {17},
+  number = {9},
+  pages = {2955-66},
+  doi = {10.1158/1078-0432.ccr-10-2724},
+  pmid = {21385931},
+  url = {https://doi.org/10.1158/1078-0432.ccr-10-2724}
+}
+
+@article{nicolauneto2018_r4,
+  title = {Esophageal squamous cell carcinoma transcriptome reveals the effect of FOXM1 on patient outcome through novel PIK3R3 mediated activation of PI3K signaling pathway.},
+  author = {Nicolau-Neto, Pedro and Da Costa, Nathalia Meireles and de Souza Santos, Paulo Thiago and Gonzaga, Isabela Martins and Ferreira, Maria Aparecida and Guaraldi, Simone and Moreira, Miguel Angelo and Seuánez, Hector N and Brewer, Lilian and Bergmann, Anke and Boroni, Mariana and Mencalha, Andre Luiz and Kruel, Cleber Dario Pinto and Lima, Sheila Coelho Soares and Esposito, Dominic and Simão, Tatiana Almeida and Pinto, Luis Felipe Ribeiro},
+  journal = {Oncotarget},
+  year = {2018},
+  volume = {9},
+  number = {24},
+  pages = {16634-16647},
+  doi = {10.18632/oncotarget.24621},
+  pmid = {29682174},
+  url = {https://doi.org/10.18632/oncotarget.24621}
+}
+
+@article{shi2022_r5,
+  title = {Profiling transcriptional heterogeneity of epithelium, fibroblasts, and immune cells in esophageal squamous cell carcinoma by single-cell RNA sequencing.},
+  author = {Shi, Ke and Li, Yueqi and Yang, Liang and Zhang, Zichao and Guo, Dan and Zhang, Jinzhong and Lu, Yucheng},
+  journal = {FASEB journal : official publication of the Federation of American Societies for Experimental Biology},
+  year = {2022},
+  volume = {36},
+  number = {11},
+  pages = {e22620},
+  doi = {10.1096/fj.202200898r},
+  pmid = {36260317},
+  url = {https://doi.org/10.1096/fj.202200898r}
+}
+
+@article{jia2023_r6,
+  title = {Single-Cell Transcriptomic Analysis of Primary and Metastatic Tumor Ecosystems in Esophageal Squamous Cell Carcinoma.},
+  author = {Jia, Yongxu and Zhang, Baifeng and Zhang, Chunyang and Kwong, Dora Lai-Wan and Chang, Zhiwei and Li, Shanshan and Wang, Zehua and Han, Huiqiong and Li, Jing and Zhong, Yali and Sui, Xin and Fu, Li and Guan, Xinyuan and Qin, Yanru},
+  journal = {Advanced science (Weinheim, Baden-Wurttemberg, Germany)},
+  year = {2023},
+  volume = {10},
+  number = {7},
+  pages = {e2204565},
+  doi = {10.1002/advs.202204565},
+  pmid = {36709495},
+  url = {https://doi.org/10.1002/advs.202204565}
+}
+
+@article{edgar2002_r7,
+  title = {Gene Expression Omnibus: NCBI gene expression and hybridization array data repository},
+  author = {Edgar, R.},
+  journal = {Nucleic Acids Research},
+  year = {2002},
+  volume = {30},
+  number = {1},
+  pages = {207-210},
+  doi = {10.1093/nar/30.1.207},
+  url = {https://doi.org/10.1093/nar/30.1.207}
+}
+
+@article{ritchie2015_r8,
+  title = {limma powers differential expression analyses for RNA-sequencing and microarray studies},
+  author = {Ritchie, Matthew E. and Phipson, Belinda and Wu, Di and Hu, Yifang and Law, Charity W. and Shi, Wei and Smyth, Gordon K.},
+  journal = {Nucleic Acids Research},
+  year = {2015},
+  volume = {43},
+  number = {7},
+  pages = {e47-e47},
+  doi = {10.1093/nar/gkv007},
+  url = {https://doi.org/10.1093/nar/gkv007}
+}
+
+@article{johnson2007_r9,
+  title = {Adjusting batch effects in microarray expression data using empirical Bayes methods},
+  author = {Johnson, W. Evan and Li, Cheng and Rabinovic, Ariel},
+  journal = {Biostatistics},
+  year = {2007},
+  volume = {8},
+  number = {1},
+  pages = {118-127},
+  doi = {10.1093/biostatistics/kxj037},
+  url = {https://doi.org/10.1093/biostatistics/kxj037}
+}
+
+@article{leek2012_r10,
+  title = {The sva package for removing batch effects and other unwanted variation in high-throughput experiments},
+  author = {Leek, Jeffrey T. and Johnson, W. Evan and Parker, Hilary S. and Jaffe, Andrew E. and Storey, John D.},
+  journal = {Bioinformatics},
+  year = {2012},
+  volume = {28},
+  number = {6},
+  pages = {882-883},
+  doi = {10.1093/bioinformatics/bts034},
+  url = {https://doi.org/10.1093/bioinformatics/bts034}
+}
+
+@article{langfelder2008_r11,
+  title = {WGCNA: an R package for weighted correlation network analysis},
+  author = {Langfelder, Peter and Horvath, Steve},
+  journal = {BMC Bioinformatics},
+  year = {2008},
+  volume = {9},
+  number = {1},
+  pages = {559},
+  doi = {10.1186/1471-2105-9-559},
+  url = {https://doi.org/10.1186/1471-2105-9-559}
+}
+
+@article{szklarczyk2023_r12,
+  title = {The STRING database in 2023: protein–protein association networks and functional enrichment analyses for any sequenced genome of interest},
+  author = {Szklarczyk, Damian and Kirsch, Rebecca and Koutrouli, Mikaela and Nastou, Katerina and Mehryary, Farrokh and Hachilif, Radja and Gable, Annika L and Fang, Tao and Doncheva, Nadezhda T and Pyysalo, Sampo and Bork, Peer and Jensen, Lars J and von Mering, Christian},
+  journal = {Nucleic Acids Research},
+  year = {2023},
+  volume = {51},
+  number = {D1},
+  pages = {D638-D646},
+  doi = {10.1093/nar/gkac1000},
+  url = {https://doi.org/10.1093/nar/gkac1000}
+}
+
+@article{wolf2018_r13,
+  title = {SCANPY: large-scale single-cell gene expression data analysis},
+  author = {Wolf, F. Alexander and Angerer, Philipp and Theis, Fabian J.},
+  journal = {Genome Biology},
+  year = {2018},
+  volume = {19},
+  number = {1},
+  pages = {15},
+  doi = {10.1186/s13059-017-1382-0},
+  url = {https://doi.org/10.1186/s13059-017-1382-0}
+}
+
+@article{pedregosa2011_r14,
+  title = {Scikit-learn: Machine Learning in Python},
+  author = {Pedregosa, Fabian and Varoquaux, Gael and Gramfort, Alexandre and Michel, Vincent and Thirion, Bertrand and Grisel, Olivier and Blondel, Mathieu and Prettenhofer, Peter and Weiss, Ron and Dubourg, Vincent and Vanderplas, Jake and Passos, Alexandre and Cournapeau, David and Brucher, Matthieu and Perrot, Matthieu and Duchesnay, Edouard},
+  journal = {Journal of Machine Learning Research},
+  year = {2011},
+  volume = {12},
+  pages = {2825-2830},
+  url = {https://jmlr.org/papers/v12/pedregosa11a.html}
+}
+
+@article{chen2016_r15,
+  title = {XGBoost},
+  author = {Chen, Tianqi and Guestrin, Carlos},
+  journal = {Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+  year = {2016},
+  pages = {785-794},
+  doi = {10.1145/2939672.2939785},
+  url = {https://doi.org/10.1145/2939672.2939785}
+}

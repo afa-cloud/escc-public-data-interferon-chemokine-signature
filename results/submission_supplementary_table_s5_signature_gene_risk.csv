@@ -1,0 +1,11 @@
+gene_symbol,signature_label,signature_gene_count,pubmed_exact_escc_count,pubmed_exact_escc_risk_count,retrieved_article_count,high_topic_overlap_article_count,fulltext_or_table_overlap_article_count,manual_fulltext_review_needed_count,max_duplication_risk_score,gene_level_decision,interpretation_cn,is_retained_signature_gene
+IFI44,literature-risk-controlled interferon/chemokine-like signature,10,0,0,0,0,0,0,0,GO_low_pubmed_overlap,未检出明显 PubMed 摘要同题重叠；仍需补充表和全文层面复核。,True
+IFI35,literature-risk-controlled interferon/chemokine-like signature,10,2,2,2,2,0,0,10,NO-GO_as_single_gene_core,存在同基因 ESCC 主题重叠；不得作为单基因核心创新点。,True
+GBP1,literature-risk-controlled interferon/chemokine-like signature,10,1,0,2,1,1,1,7,NO-GO_as_single_gene_core,存在同基因 ESCC 主题重叠；不得作为单基因核心创新点。,True
+IFIT1,literature-risk-controlled interferon/chemokine-like signature,10,0,0,2,0,1,0,5,Conditional_GO_signature_member_only,存在摘要或全文/表格层面重叠；可作为 signature 成员，不能单独包装。,True
+ISG15,literature-risk-controlled interferon/chemokine-like signature,10,4,3,8,3,3,2,9,NO-GO_as_single_gene_core,存在同基因 ESCC 主题重叠；不得作为单基因核心创新点。,True
+IFIT3,literature-risk-controlled interferon/chemokine-like signature,10,4,4,6,4,2,0,10,NO-GO_as_single_gene_core,存在同基因 ESCC 主题重叠；不得作为单基因核心创新点。,True
+IRF1,literature-risk-controlled interferon/chemokine-like signature,10,5,5,12,4,2,1,10,NO-GO_as_single_gene_core,存在同基因 ESCC 主题重叠；不得作为单基因核心创新点。,True
+DDX58,literature-risk-controlled interferon/chemokine-like signature,10,0,0,0,0,0,0,0,GO_low_pubmed_overlap,未检出明显 PubMed 摘要同题重叠；仍需补充表和全文层面复核。,True
+CXCL11,literature-risk-controlled interferon/chemokine-like signature,10,5,5,8,4,2,2,10,NO-GO_as_single_gene_core,存在同基因 ESCC 主题重叠；不得作为单基因核心创新点。,True
+IFI6,literature-risk-controlled interferon/chemokine-like signature,10,6,5,7,5,1,2,10,NO-GO_as_single_gene_core,存在同基因 ESCC 主题重叠；不得作为单基因核心创新点。,True
